@@ -19,7 +19,7 @@ If you are using Git:
 1. Open your terminal/command line.
 1. Go to the folder you want the project to be in using `cd <path>`.
 1. Type and enter: 
-```git clone https://github.com/nadyafebi/vampire-village.git```
+```git clone https://github.com/Vampire-Village/game.git```
 
 # Adding the Project to Unity
 
