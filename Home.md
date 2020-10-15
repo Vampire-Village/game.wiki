@@ -1,1 +1,1 @@
-Welcome to the game wiki!
+:beginner: [Getting Started](wiki/Getting-Started)
