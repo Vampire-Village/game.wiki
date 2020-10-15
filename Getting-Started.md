@@ -11,7 +11,7 @@ Recommended:
 # Cloning the Git Repository
 
 If you are using GitHub Desktop:
-1. Click the green "Code" button on top of the repository page.
+1. Click the green "Code" button on top of the [repository page](https://github.com/Vampire-Village/game).
 1. Click "Open with GitHub for Desktop".
 1. A new window from the app should pop up. You can choose which folder you want the project to be in and then click "Clone".
 
