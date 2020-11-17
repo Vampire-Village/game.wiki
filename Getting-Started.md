@@ -27,3 +27,5 @@ If you are using Git:
 2. Click the white "Add" button on top right.
 3. Navigate to where you cloned the repository and click "Select Folder".
 4. Now you should see the project on the list and you can click on it to open the project in Unity.
+
+If you encounter a missing ParrelSync package error, read the [ParrelSync Guides](https://github.com/Vampire-Village/game/wiki/ParrelSync-Guides#fixing-missing-parrelsync-package) to fix it.
