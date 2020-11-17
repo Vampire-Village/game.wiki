@@ -16,3 +16,24 @@ When you first downloaded the project, you might encounter an error in your Unit
 ![](https://github.com/VeriorPies/ParrelSync/raw/master/Images/UPM_2.png?raw=true)
 
 6. Make sure that ParrelSync is on the package list and you're all set!
+
+# Using ParrelSync
+
+## Creating and Opening Clones
+
+1. In the Unity Editor, open the Clones Manager window (`ParrelSync > Clones Manager`).
+2. Click `Add new clone`. This will copy the entire project. It will take some time.
+3. Click `Open in New Editor` to open the clone.
+
+Note: The clones are synced to the main project. Any changes you make to the clone **will be lost**. So make sure to only edit and save your progress in the main project!
+
+## Testing Multiplayer
+
+You will need at least 2 clones to test for multiplayer. The main project is the server and the clones are the clients.
+
+1. On the main project and clones, open the `StartMenu` scene.
+2. Start the game on the main project. This should show a window in the game saying `Running on server mode.`.
+3. Start the game on the clones. This should show the normal start menu window with the `Create Room` and `Join Room` buttons.
+4. You can now test and play the game!
+
+If it says on the client that it is unable to connect to the server, then something is wrong (server is offline or there is a bug).
