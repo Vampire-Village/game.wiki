@@ -29,10 +29,10 @@ Note: The clones are synced to the main project. Any changes you make to the clo
 
 ## Testing Multiplayer
 
-You will need at least 2 clones to test for multiplayer. The main project is the server and the clones are the clients.
+You will need at least 2 clones to test for multiplayer with your own computer. The main project is the server and the clones are the clients.
 
-1. On the main project and clones, open the `StartMenu` scene.
-2. Start the game on the main project. This should show a window in the game saying `Running on server mode.`.
+1. On the main project and clones, open the `Network` scene.
+2. Start the game on the main project. This should show a black screen. As long as there is no error on the Console tab, you're good!
 3. Start the game on the clones. This should show the normal start menu window with the `Create Room` and `Join Room` buttons.
 4. You can now test and play the game!
 
