@@ -7,6 +7,7 @@ Required:
 Recommended:
 * [GitHub for Desktop](https://desktop.github.com/)
 * [Visual Studio Code](https://code.visualstudio.com/)
+* [Blender](https://www.blender.org/) (needed to see some of the models used in-game)
 
 # Cloning the Git Repository
 
